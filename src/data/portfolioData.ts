@@ -1,3 +1,5 @@
+import heroPortraitSrc from '../assets/images/hero_portrait_extended_1798184075808.jpg';
+
 export type SectionKey = 'hero' | 'redbook' | 'story' | 'project' | 'info';
 
 export type ProjectCategory = 'all' | 'concept' | 'exhibition' | 'packaging' | 'editorial';
@@ -50,7 +52,7 @@ export interface CapabilityCard {
   methods: string[];
 }
 
-export const HERO_ARTWORK_SRC = '/src/assets/images/hero_portrait_extended_1798184075808.jpg';
+export const HERO_ARTWORK_SRC = heroPortraitSrc;
 
 export const DESIGNER_PROFILE = {
   name: '江书妍',

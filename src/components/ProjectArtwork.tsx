@@ -11,77 +11,77 @@ interface ProjectArtworkProps {
 
 const WOOD_EXHIBITION_IMAGES = [
   {
-    src: '/assets/aistudio/QYK_____-01-01-01_6eedacc2.jpg',
+    src: './assets/aistudio/QYK_____-01-01-01_6eedacc2.jpg',
     alt: '钱云可木雕作品展《痕迹木语》主视觉海报',
   },
   {
-    src: '/assets/aistudio/____II-04_3d7c2f21.jpg',
+    src: './assets/aistudio/____II-04_3d7c2f21.jpg',
     alt: '《痕迹木语》个展邀请函',
   },
   {
-    src: '/assets/aistudio/________1-07-07-07_29c6b227.jpg',
+    src: './assets/aistudio/________1-07-07-07_29c6b227.jpg',
     alt: '《痕迹木语》个展展陈动线与作品目录',
   },
   {
-    src: '/assets/aistudio/_DSC9064_ace17317.jpg',
+    src: './assets/aistudio/_DSC9064_ace17317.jpg',
     alt: '《痕迹木语》个展展厅现场实拍',
   },
   {
-    src: '/assets/aistudio/____-06_be529f4b.jpg',
+    src: './assets/aistudio/____-06_be529f4b.jpg',
     alt: '当代木雕艺术群展主视觉海报',
   },
   {
-    src: '/assets/aistudio/____II-02_af9022c9.jpg',
+    src: './assets/aistudio/____II-02_af9022c9.jpg',
     alt: '当代木雕艺术群展邀请函',
   },
   {
-    src: '/assets/aistudio/____-08-08-08-08_2eeebe18.jpg',
+    src: './assets/aistudio/____-08-08-08-08_2eeebe18.jpg',
     alt: '当代木雕艺术群展展陈动线与作品目录',
   },
   {
-    src: '/assets/aistudio/_DSC9089_71a629c5.jpg',
+    src: './assets/aistudio/_DSC9089_71a629c5.jpg',
     alt: '当代木雕艺术群展展厅入口实拍',
   },
 ] as const;
 
 const PACKAGING_IMAGES = [
   {
-    src: '/assets/aistudio/1d6b29494d82a5f2221469d0d6cb1335_d55ac2bf.jpg',
+    src: './assets/aistudio/1d6b29494d82a5f2221469d0d6cb1335_d55ac2bf.jpg',
     alt: '衢州人请你嗦粉干礼盒手持场景实拍',
   },
   {
-    src: '/assets/aistudio/1_2_1eab7a43.jpg',
+    src: './assets/aistudio/1_2_1eab7a43.jpg',
     alt: '衢州人请你嗦粉干礼盒桌面陈列实拍',
   },
   {
-    src: '/assets/aistudio/2ad48ae506bf713f18fc79a2556d065f_0f7b015a.jpg',
+    src: './assets/aistudio/2ad48ae506bf713f18fc79a2556d065f_0f7b015a.jpg',
     alt: '衢州人请你嗦粉干礼盒与辣酱组合实拍',
   },
   {
-    src: '/assets/aistudio/4_4840d837.png',
+    src: './assets/aistudio/4_4840d837.png',
     alt: '龙游人请你食笋干礼盒窗景实拍',
   },
   {
-    src: '/assets/aistudio/2_cc1aef72.png',
+    src: './assets/aistudio/2_cc1aef72.png',
     alt: '龙游人请你食笋干礼盒俯拍陈列',
   },
 ] as const;
 
 const LIGHTSTAR_IMAGES: readonly GalleryImageItem[] = [
   {
-    src: '/assets/aistudio/1_04fdb476.jpg',
+    src: './assets/aistudio/1_04fdb476.jpg',
     alt: 'Lightstar 夯土灯具棚拍全景与星点透光效果',
   },
   {
-    src: '/assets/aistudio/2_ea075481.jpg',
+    src: './assets/aistudio/2_ea075481.jpg',
     alt: 'Lightstar 夯土灯具客厅石材茶几陈设实拍',
   },
   {
-    src: '/assets/aistudio/3_1272889a.jpg',
+    src: './assets/aistudio/3_1272889a.jpg',
     alt: 'Lightstar 夯土灯具木质书桌工作室场景实拍',
   },
   {
-    src: '/assets/aistudio/4_8c21b7d1.jpg',
+    src: './assets/aistudio/4_8c21b7d1.jpg',
     alt: 'Lightstar 夯土灯具石台展陈空间实拍',
   },
 ];
@@ -104,47 +104,47 @@ type GalleryImageItem = {
 
 const ONECITY_IMAGES: readonly GalleryImageItem[] = [
   {
-    src: '/assets/aistudio/Rander_04032e4d.jpg',
+    src: './assets/aistudio/Rander_04032e4d.jpg',
     alt: '建筑夜景效果渲染图',
   },
   {
-    src: '/assets/aistudio/_____fde1818e.jpg',
+    src: './assets/aistudio/_____fde1818e.jpg',
     alt: '体块生成演变分析图',
   },
   {
-    src: '/assets/aistudio/___509372e2.jpg',
+    src: './assets/aistudio/___509372e2.jpg',
     alt: '建筑剖透视图',
   },
   {
-    src: '/assets/aistudio/____-Explored_091e9db6.png',
+    src: './assets/aistudio/____-Explored_091e9db6.png',
     alt: '轴测拆解爆炸图',
   },
   {
-    src: '/assets/aistudio/______9ccd9240.jpg',
+    src: './assets/aistudio/______9ccd9240.jpg',
     alt: '艺术家背景与材料肌理拼贴板',
   },
   {
-    src: '/assets/aistudio/01-________b9cfcd1e.jpg',
+    src: './assets/aistudio/01-________b9cfcd1e.jpg',
     alt: '人体比例模度分析图',
   },
   {
-    src: '/assets/aistudio/02-________2b5bffac.jpg',
+    src: './assets/aistudio/02-________2b5bffac.jpg',
     alt: '家具尺度与人体姿态序列图',
   },
   {
-    src: '/assets/aistudio/______8873aa58.jpg',
+    src: './assets/aistudio/______8873aa58.jpg',
     alt: '基地周边院落类型与大场地分析图',
   },
   {
-    src: '/assets/aistudio/01-1_100____-2_7284c237.jpg',
+    src: './assets/aistudio/01-1_100____-2_7284c237.jpg',
     alt: '1:100场地实体模型俯拍图',
   },
   {
-    src: '/assets/aistudio/02-1_20__-7_696aa181.jpg',
+    src: './assets/aistudio/02-1_20__-7_696aa181.jpg',
     alt: '1:20墙身模型立面实拍图',
   },
   {
-    src: '/assets/aistudio/02-1_20__-1_2ff00b82.png',
+    src: './assets/aistudio/02-1_20__-1_2ff00b82.png',
     alt: '1:20墙身模型剖面实拍图',
     // Non-destructive 4:3 crop matching 02-1比20墙身-7 (91.1% width, 19.0% bottom baseline).
     crop: {
@@ -161,63 +161,63 @@ const ONECITY_IMAGES: readonly GalleryImageItem[] = [
 
 const GOA_IMAGES: readonly GalleryImageItem[] = [
   {
-    src: '/assets/aistudio/Step1_e267cacc.png',
+    src: './assets/aistudio/Step1_e267cacc.png',
     alt: 'Step 1 历史的遗存：吴江古城墙与1949年盛家厍地图考据',
   },
   {
-    src: '/assets/aistudio/Step2_d9e61b27.png',
+    src: './assets/aistudio/Step2_d9e61b27.png',
     alt: 'Step 2 当下生活风貌：历史建筑、古树、古桥与原住民保留',
   },
   {
-    src: '/assets/aistudio/Step3_b16226bc.png',
+    src: './assets/aistudio/Step3_b16226bc.png',
     alt: 'Step 3 引入交通，接入城市：人车混行、分时管控与接驳节点',
   },
   {
-    src: '/assets/aistudio/Step4_beedcaa8.png',
+    src: './assets/aistudio/Step4_beedcaa8.png',
     alt: 'Step 4 地下系统：地下车库与箱涵连接分析',
   },
   {
-    src: '/assets/aistudio/Step5_6aecad24.png',
+    src: './assets/aistudio/Step5_6aecad24.png',
     alt: 'Step 5 场地分区：枕水人家、邻水餐饮与滨水商业片区',
   },
   {
-    src: '/assets/aistudio/Step6_9e8f1805.png',
+    src: './assets/aistudio/Step6_9e8f1805.png',
     alt: 'Step 6 场地肌理重塑：接续肌理与历史肌理对照',
   },
   {
-    src: '/assets/aistudio/Step7_f5af2588.png',
+    src: './assets/aistudio/Step7_f5af2588.png',
     alt: 'Step 7 多种业态功能复合：11处店铺一二层平面与业态分工',
   },
   {
-    src: '/assets/aistudio/Step7_1_21076eab.png',
+    src: './assets/aistudio/Step7_1_21076eab.png',
     alt: 'Step 7 多种业态功能复合：主力餐饮店铺平面与尺度标注',
   },
   {
-    src: '/assets/aistudio/Step8_664fe7cd.png',
+    src: './assets/aistudio/Step8_664fe7cd.png',
     alt: 'Step 8 风貌协调：修复驳岸历史照片与改造效果对比',
   },
   {
-    src: '/assets/aistudio/Step8_1_b7737190.png',
+    src: './assets/aistudio/Step8_1_b7737190.png',
     alt: 'Step 8 风貌协调：历史肌理剖面（支摘窗与吧台）',
   },
   {
-    src: '/assets/aistudio/Step8_2_23e18d46.png',
+    src: './assets/aistudio/Step8_2_23e18d46.png',
     alt: 'Step 8 风貌协调：历史肌理剖面（支摘窗与美人靠）',
   },
   {
-    src: '/assets/aistudio/Step8_3_c3f784c3.png',
+    src: './assets/aistudio/Step8_3_c3f784c3.png',
     alt: 'Step 8 风貌协调：落地玻璃滨水立面剖面与效果',
   },
   {
-    src: '/assets/aistudio/Step8_4_064f88c1.png',
+    src: './assets/aistudio/Step8_4_064f88c1.png',
     alt: 'Step 8 风貌协调：老街杂货铺（宝珍烟杂店）保留与修复',
   },
   {
-    src: '/assets/aistudio/Step8_5_1e39a818.png',
+    src: './assets/aistudio/Step8_5_1e39a818.png',
     alt: 'Step 8 风貌协调：街道客厅改造前后对比与空间效果',
   },
   {
-    src: '/assets/aistudio/Step9_560a2a1d.png',
+    src: './assets/aistudio/Step9_560a2a1d.png',
     alt: '枕水人家片区#4与#2号墙身大样及4号商铺立面',
   },
 ];
@@ -845,7 +845,7 @@ export const ProjectArtwork: React.FC<ProjectArtworkProps> = ({
           aria-label="广汽丰田xCAA·SUV设计竞赛提案实景效果图"
         >
           <img
-            src="/assets/aistudio/2495863a6ba8ca6f604a0a4df0ea399e_2cf73af3.jpeg"
+            src="./assets/aistudio/2495863a6ba8ca6f604a0a4df0ea399e_2cf73af3.jpeg"
             alt="广汽丰田xCAA·SUV设计竞赛提案侧面效果图"
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover object-[50%_68%]"
@@ -911,7 +911,7 @@ export const ProjectArtwork: React.FC<ProjectArtworkProps> = ({
             <rect x="74" y="62" width="326" height="416" fill="#FFFFFF" />
             <rect x="74" y="408" width="326" height="70" fill="#F8F8F8" />
             <image
-              href="/assets/aistudio/4210527677ec61a04043128a51f9f165_a271f7a8.png"
+              href="./assets/aistudio/4210527677ec61a04043128a51f9f165_a271f7a8.png"
               x="74"
               y="21.37"
               width="326"
@@ -924,7 +924,7 @@ export const ProjectArtwork: React.FC<ProjectArtworkProps> = ({
             <rect x="400" y="62" width="326" height="416" fill="#FFFFFF" />
             <rect x="400" y="62" width="326" height="12" fill="#043496" />
             <image
-              href="/assets/aistudio/4ae3e5e8f4ac3da077f7398c510a1ac5_40908ece.png"
+              href="./assets/aistudio/4ae3e5e8f4ac3da077f7398c510a1ac5_40908ece.png"
               x="400"
               y="-9.89"
               width="326"
