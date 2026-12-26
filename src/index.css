@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gallery: #f7f4ed;
+  --color-gallery-warm: #efeae0;
+  --color-gallery-card: #fcfaf5;
+  --color-emerald-deep: #0b6634;
+  --color-emerald-hero: #0e763b;
+  --color-emerald-mid: #168746;
+  --color-blossom: #f162a3;
+  --color-blossom-soft: #f7a6c8;
+  --color-crimson: #c61a18;
+  --color-ink: #17201b;
+  --color-ink-muted: #526058;
+  --color-line: #ddd8cc;
+
+  --font-serif: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+  --font-sans: "DM Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-gallery);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: var(--color-gallery);
+    color: var(--color-ink);
+  }
+
+  ::selection {
+    background-color: rgba(241, 98, 163, 0.28);
+    color: #0b6634;
+  }
+}
+
+/* Tactile risograph paper grain echoing the hero portrait artwork */
+.riso-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.22) 0.65px, transparent 0.65px),
+    radial-gradient(rgba(0, 0, 0, 0.14) 0.55px, transparent 0.55px);
+  background-size: 7px 7px, 5px 5px;
+  background-position: 0 0, 3px 2px;
+}
+
+.paper-grain {
+  background-image: radial-gradient(rgba(23, 32, 27, 0.05) 0.6px, transparent 0.6px);
+  background-size: 6px 6px;
+}
+
+/* Custom hairline scrollbar for Xiaohongshu phone frame */
+.phone-scroll::-webkit-scrollbar {
+  width: 3px;
+}
+.phone-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.phone-scroll::-webkit-scrollbar-thumb {
+  background: rgba(23, 32, 27, 0.16);
+  border-radius: 999px;
+}
+
+/* Subtle transition easing */
+.ease-gallery {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-modal-in {
+  animation: modalIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-page-fade {
+  animation: pageFade 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
